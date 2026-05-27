@@ -39,3 +39,4 @@ desktop.ini
 *.tmp
 *.bak
 *.log
+push_to_github.bat
