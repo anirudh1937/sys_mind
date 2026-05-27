@@ -1,0 +1,1 @@
+"""SysMind CustomTkinter tabs."""
